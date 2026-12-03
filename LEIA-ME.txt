@@ -1,0 +1,10 @@
+Site Ramon Pires Advocacia
+
+Como usar:
+1. Extraia o ZIP.
+2. Abra o arquivo index.html no navegador para visualizar.
+3. Para colocar no ar, envie index.html e style.css para a hospedagem (pasta public_html ou equivalente).
+
+Para editar textos, telefone e endereço, abra o index.html em um editor de texto.
+Para editar cores, abra o style.css e altere os valores no início do arquivo (bloco :root).
+O site usa fontes do Google Fonts, então precisa de internet para exibir as fontes originais.
